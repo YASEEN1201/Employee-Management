@@ -1,0 +1,32 @@
+add employees to the list
+======================================
+employees addedEmployee [id=1, name=malli, salary=60000.0]
+employees addedEmployee [id=2, name=arjun, salary=60000.0]
+employees addedEmployee [id=3, name=neha, salary=60000.0]
+employees addedEmployee [id=4, name=manisha, salary=60000.0]
+employees addedEmployee [id=5, name=malli, salary=60000.0]
+All employees
+========================================
+Employee [id=1, name=malli, salary=60000.0]
+Employee [id=2, name=arjun, salary=60000.0]
+Employee [id=3, name=neha, salary=60000.0]
+Employee [id=4, name=manisha, salary=60000.0]
+Employee [id=5, name=malli, salary=60000.0]
+Get Employee By
+==========================================
+Get Employee By Id 2:
+Employee [id=2, name=arjun, salary=60000.0]
+update employee 
+=====================================
+update employee with id:3
+Employee updatedEmployee [id=3, name=sai, salary=25000.0]
+Delete Employee
+========================================
+delete employee with id 5
+
+All employees
+=======================================
+Employee [id=1, name=malli, salary=60000.0]
+Employee [id=2, name=arjun, salary=60000.0]
+Employee [id=3, name=sai, salary=25000.0]
+Employee [id=4, name=manisha, salary=60000.0]
